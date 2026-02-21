@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with SmartFlask Foundation — reach out for partnerships, volunteering, or questions about our programs.">
+  <title>Contact Us — SmartFlask Foundation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="18" cy="18" r="18" fill="#0d9488"/>
+          <path d="M18 8C18 8 10 18 10 22a8 8 0 0016 0c0-4-8-14-8-14z" fill="white"/>
+        </svg>
+        SmartFlask Foundation
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="impact.html">Impact</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="donate.html" class="btn-donate-nav">Donate</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Get in Touch</h1>
+      <p>Have a question, want to partner, or interested in volunteering? We'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- Contact Grid -->
+  <section>
+    <div class="container">
+      <div class="contact-grid reveal">
+        <!-- Contact Form -->
+        <div class="contact-form">
+          <h3 style="font-size: 1.5rem; margin-bottom: 8px;">Send Us a Message</h3>
+          <p style="color: var(--gray-500); margin-bottom: 28px; font-size: 0.95rem;">Fill out the form below and we'll get back to you within 48 hours.</p>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required>
+              <p class="form-error" id="nameError">Please enter your name.</p>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              <p class="form-error" id="emailError">Please enter a valid email address.</p>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="">Select a topic</option>
+                <option value="general">General Inquiry</option>
+                <option value="volunteer">Volunteering</option>
+                <option value="partnership">Partnership Opportunity</option>
+                <option value="programs">Program Information</option>
+                <option value="donation">Donation Question</option>
+                <option value="media">Media / Press</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Tell us how we can help..." required></textarea>
+              <p class="form-error" id="messageError">Please enter your message.</p>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Contact Info Cards -->
+        <div class="contact-info-cards">
+          <div class="contact-info-card">
+            <div class="icon-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p>chloeh09@hotmail.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Ready to Make a Difference?</h2>
+      <p>Join thousands of supporters helping build healthier, more hydrated communities everywhere.</p>
+      <div class="cta-buttons">
+        <a href="donate.html" class="btn btn-primary btn-lg">Donate Now</a>
+        <a href="about.html" class="btn btn-outline-white btn-lg">Learn About Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="color: white;">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="18" cy="18" r="18" fill="#0d9488"/>
+              <path d="M18 8C18 8 10 18 10 22a8 8 0 0016 0c0-4-8-14-8-14z" fill="white"/>
+            </svg>
+            SmartFlask Foundation
+          </a>
+          <p>A nonprofit organization dedicated to combating chronic dehydration through community education, hydration access programs, and public health advocacy.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="impact.html">Our Impact</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SmartFlask Foundation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast">Message sent successfully! We'll be in touch soon.</div>
+
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Form validation and submission
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      let valid = true;
+
+      // Name validation
+      const name = document.getElementById('name');
+      const nameError = document.getElementById('nameError');
+      if (!name.value.trim()) {
+        name.classList.add('error');
+        nameError.style.display = 'block';
+        valid = false;
+      } else {
+        name.classList.remove('error');
+        nameError.style.display = 'none';
+      }
+
+      // Email validation
+      const email = document.getElementById('email');
+      const emailError = document.getElementById('emailError');
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!email.value.trim() || !emailRegex.test(email.value)) {
+        email.classList.add('error');
+        emailError.style.display = 'block';
+        valid = false;
+      } else {
+        email.classList.remove('error');
+        emailError.style.display = 'none';
+      }
+
+      // Message validation
+      const message = document.getElementById('message');
+      const messageError = document.getElementById('messageError');
+      if (!message.value.trim()) {
+        message.classList.add('error');
+        messageError.style.display = 'block';
+        valid = false;
+      } else {
+        message.classList.remove('error');
+        messageError.style.display = 'none';
+      }
+
+      if (valid) {
+        // Show success toast
+        const toast = document.getElementById('toast');
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 4000);
+        form.reset();
+      }
+    });
+
+    // Remove error on input
+    document.querySelectorAll('.form-group input, .form-group textarea').forEach(el => {
+      el.addEventListener('input', function() {
+        this.classList.remove('error');
+        const errorEl = this.parentElement.querySelector('.form-error');
+        if (errorEl) errorEl.style.display = 'none';
+      });
+    });
+  </script>
+</body>
+</html>
